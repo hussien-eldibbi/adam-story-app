@@ -9,35 +9,41 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f4ef;
+      --bg: #f4f6fb;
       --surface: #ffffff;
-      --text: #1f2933;
-      --muted: #5f6c7b;
-      --primary: #1b5e20;
-      --primary-soft: #e8f5e9;
-      --border: #e2e6ea;
-      --font-size: 21px;
-      --font-family: 'Cairo', sans-serif;
+      --text: #17233b;
+      --muted: #66738a;
+      --primary: #173f7a;
+      --primary-soft: #e8eef8;
+      --gold: #b58a3a;
+      --gold-soft: #f7f0e2;
+      --border: #dce3ef;
+      --font-size: 22px;
+      --font-family: 'Amiri', serif;
     }
 
     body.theme-warm {
-      --bg: #f3ead8;
-      --surface: #fbf6ec;
-      --text: #2c241b;
-      --muted: #6e5e4d;
-      --primary: #7c4d00;
-      --primary-soft: #f5e6c8;
-      --border: #e3d5bc;
+      --bg: #f4efe5;
+      --surface: #fffaf0;
+      --text: #2d2a25;
+      --muted: #766b5b;
+      --primary: #173f7a;
+      --primary-soft: #eee5d2;
+      --gold: #a77b2d;
+      --gold-soft: #f5ead2;
+      --border: #e5d9c4;
     }
 
     body.theme-dark {
-      --bg: #121619;
-      --surface: #1b2126;
-      --text: #e6ecf0;
-      --muted: #9aa7b2;
-      --primary: #4caf50;
-      --primary-soft: #1e3322;
-      --border: #2b343b;
+      --bg: #101a2b;
+      --surface: #17243a;
+      --text: #edf2fa;
+      --muted: #aab7ca;
+      --primary: #d6b46c;
+      --primary-soft: #293750;
+      --gold: #d6b46c;
+      --gold-soft: #293750;
+      --border: #34435b;
     }
 
     * {
@@ -51,7 +57,7 @@
       color: var(--text);
       font-family: var(--font-family);
       line-height: 1.95;
-      padding-bottom: 84px;
+      padding-bottom: 34px;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
@@ -61,7 +67,7 @@
       z-index: 20;
       background-color: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 12px 16px;
+      padding: 12px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -69,7 +75,7 @@
     }
 
     .app-title {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--primary);
       white-space: nowrap;
@@ -87,10 +93,10 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      padding: 6px 11px;
-      border-radius: 8px;
+      padding: 8px 13px;
+      border-radius: 10px;
       font-family: inherit;
-      font-size: 13px;
+      font-size: 15px;
       font-weight: 600;
       cursor: pointer;
     }
@@ -102,29 +108,31 @@
     }
 
     .container {
-      max-width: 760px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 16px;
+      padding: 20px 16px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 16px;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 5px 18px rgba(23, 63, 122, 0.045);
     }
 
     .cover-box {
       text-align: center;
-      padding: 24px 18px;
+      padding: 26px 20px;
+      border-top: 4px solid var(--gold);
     }
 
     .cover-badge {
       display: inline-block;
-      background: var(--primary-soft);
+      background: var(--gold-soft);
       color: var(--primary);
-      padding: 4px 12px;
+      padding: 5px 15px;
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
@@ -132,19 +140,20 @@
     }
 
     .cover-title {
-      font-size: 25px;
+      font-size: 30px;
       font-weight: 700;
-      margin-bottom: 6px;
+      color: var(--primary);
+      margin-bottom: 8px;
     }
 
     .cover-sub {
       color: var(--muted);
-      font-size: 14px;
+      font-size: 18px;
       margin-bottom: 8px;
     }
 
     .cover-author {
-      font-size: 14px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--primary);
       margin-bottom: 16px;
@@ -195,12 +204,12 @@
     }
 
     .chapter-heading {
-      font-size: 21px;
+      font-size: 26px;
       font-weight: 700;
       color: var(--primary);
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--gold);
     }
 
       .chapter-body {
@@ -209,7 +218,91 @@
     }
 
     .chapter-body p {
-      margin-bottom: 15px;
+      margin-bottom: 19px;
+      line-height: 2.05;
+    }
+
+    .quran-verse {
+      color: var(--gold);
+      font-weight: 700;
+      background: var(--gold-soft);
+      border-radius: 7px;
+      padding: 1px 4px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .subheading-label {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .save-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 20px);
+      background: var(--primary);
+      color: #fff;
+      padding: 9px 20px;
+      border-radius: 999px;
+      font-size: 15px;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s ease;
+      z-index: 100;
+      box-shadow: 0 5px 18px rgba(0,0,0,.18);
+    }
+
+    .save-toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .reading-hint {
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    body.reading-mode {
+      padding: 0;
+      background: var(--surface);
+    }
+
+    body.reading-mode .app-header,
+    body.reading-mode .cover-box,
+    body.reading-mode .settings-card,
+    body.reading-mode .nav-footer,
+    body.reading-mode .reading-hint {
+      display: none !important;
+    }
+
+    body.reading-mode .container {
+      max-width: 900px;
+      padding: 12px 20px 30px;
+    }
+
+    body.reading-mode .chapter-card {
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      margin: 0;
+      padding: 12px 4px;
+      min-height: 100vh;
+      background: var(--surface);
+    }
+
+    body.reading-mode .chapter-heading {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 18px; }
+      .cover-title { font-size: 27px; }
+      .chapter-body { text-align: right; }
+      .controls-bar { justify-content: center; }
     }
 
     .nav-footer {
@@ -260,7 +353,7 @@
     }
 
     .modal-backdrop.open {
-      display: none;
+      display: flex;
     }
 
     .modal-box {
@@ -284,12 +377,7 @@
       margin-bottom: 16px;
     }
   </style>
-
-  <link rel="manifest" href="./manifest.webmanifest">
-  <meta name="theme-color" content="#1b5e20">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-\n</head>
+</head>
 <body>
   <header class="app-header">
     <div class="app-title">قصة آدم عليه السلام</div>
@@ -329,9 +417,9 @@
       </div>
     </section>
 
-    <article class="card">
+    <article class="card chapter-card">
       <h2 class="chapter-heading" id="chapterTitle"></h2>
-      <div class="chapter-body" id="chapterBody"></div>
+      <div class="chapter-body" id="chapterBody"></div>\n      <p class="reading-hint">المس نص القراءة لإخفاء عناصر التحكم، والمس مرة أخرى لإظهارها</p>
 
       <div class="nav-footer">
         <button class="btn" id="prevBtn">الفصل السابق</button>
@@ -512,14 +600,13 @@
 
     let currentIndex = Number(localStorage.getItem('adam_story_chapter') || 0);
     let fontSize = Number(localStorage.getItem('adam_story_fontsize') || 19);
-    let useAmiri = localStorage.getItem('adam_story_font') === 'amiri';
+    let useAmiri = localStorage.getItem('adam_story_font_v2') !== 'cairo';
 
     const chapterTitleEl = document.getElementById('chapterTitle');
     const chapterBodyEl = document.getElementById('chapterBody');
     const chapterCounterEl = document.getElementById('chapterCounter');
     const tocPanelEl = document.getElementById('tocPanel');
     const tocListEl = document.getElementById('tocList');
-    const adModalEl = document.getElementById('adModal');
 
     function applyPreferences() {
       document.documentElement.style.setProperty('--font-size', fontSize + 'px');
@@ -528,7 +615,7 @@
         useAmiri ? "'Amiri', serif" : "'Cairo', sans-serif"
       );
       localStorage.setItem('adam_story_fontsize', String(fontSize));
-      localStorage.setItem('adam_story_font', useAmiri ? 'amiri' : 'cairo');
+      localStorage.setItem('adam_story_font_v2', useAmiri ? 'amiri' : 'cairo');
     }
 
     function renderToc() {
@@ -545,15 +632,29 @@
       });
     }
 
-    function goToChapter(index, showAdIfNeeded = false) {
+    function formatParagraph(paragraph) {
+      let content = paragraph.replace(/﴿([^﴾]+)﴾/g, '<span class="quran-verse">﴿$1﴾</span>');
+      const heading = content.match(/^((?:\\d+\\.\\s*[^:]{2,75}:|دروس الفصل:|خلاصة الفصل:|مقدمة الفصل:|منهج الكتاب:|الإهداء:|كلمة المؤلف:))/);
+      if (heading) {
+        content = '<strong class="subheading-label">' + heading[1] + '</strong>' + content.slice(heading[1].length);
+      }
+      return '<p>' + content + '</p>';
+    }
+
+    function showSaveToast() {
+      const toast = document.getElementById('saveToast');
+      toast.classList.add('show');
+      window.setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+
+    function goToChapter(index) {
       if (index < 0 || index >= chapters.length) return;
-      const previousIndex = currentIndex;
       currentIndex = index;
       localStorage.setItem('adam_story_chapter', String(currentIndex));
 
       const ch = chapters[currentIndex];
       chapterTitleEl.textContent = ch.title;
-      chapterBodyEl.innerHTML = ch.paragraphs.map(p => `<p>${p}</p>`).join('');
+      chapterBodyEl.innerHTML = ch.paragraphs.map(formatParagraph).join('');
       chapterCounterEl.textContent = `القسم ${currentIndex + 1} من ${chapters.length}`;
 
       document.getElementById('prevBtn').disabled = currentIndex === 0;
@@ -561,10 +662,6 @@
 
       renderToc();
       window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      if (showAdIfNeeded && previousIndex !== currentIndex && (currentIndex % 2 === 0)) {
-        adModalEl.classList.add('open');
-      }
     }
 
     document.getElementById('toggleTocBtn').onclick = () => {
@@ -574,16 +671,16 @@
 
     document.getElementById('bookmarkBtn').onclick = () => {
       localStorage.setItem('adam_story_chapter', String(currentIndex));
-      alert('تم حفظ علامتك المرجعية عند: ' + chapters[currentIndex].title);
+      showSaveToast();
     };
 
     document.getElementById('continueBtn').onclick = () => {
       const saved = Number(localStorage.getItem('adam_story_chapter') || 0);
-      goToChapter(saved, false);
+      goToChapter(saved);
     };
 
-    document.getElementById('prevBtn').onclick = () => goToChapter(currentIndex - 1, true);
-    document.getElementById('nextBtn').onclick = () => goToChapter(currentIndex + 1, true);
+    document.getElementById('prevBtn').onclick = () => goToChapter(currentIndex - 1);
+    document.getElementById('nextBtn').onclick = () => goToChapter(currentIndex + 1);
 
     document.getElementById('fontLarger').onclick = () => {
       if (fontSize < 28) {
@@ -618,26 +715,8 @@
       document.body.classList.add('theme-dark');
     };
 
-    document.getElementById('testInterstitialBtn').onclick = () => {
-      adModalEl.classList.add('open');
-    };
-
-    document.getElementById('closeAdModal').onclick = () => {
-      adModalEl.classList.remove('open');
-    };
-
     applyPreferences();
     goToChapter(currentIndex, false);
   </script>
-
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js").catch(function (error) {
-      console.error("Service worker registration failed:", error);
-    });
-  });
-}
-</script>
-\n</body>
+</body>
 </html>
