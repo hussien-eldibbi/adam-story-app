@@ -1,4 +1,4 @@
-const CACHE_NAME = "adam-story-offline-v1";
+const CACHE_NAME = "adam-story-offline-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
