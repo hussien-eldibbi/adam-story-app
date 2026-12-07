@@ -1,14 +1,6 @@
-
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HM4B7ELN8H"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-HM4B7ELN8H');
-</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>قصة آدم عليه السلام - حسين محمد الدبي</title>
@@ -17,87 +9,336 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg:#eef2f8; --surface:#fff; --text:#1e2a3d; --muted:#788397;
-      --primary:#173f7a; --primary-soft:#e8eef8; --gold:#b58a3a;
-      --gold-soft:#f7f0e2; --border:#dce3ef; --font-size:21px;
-      --font-family:'Amiri',serif; --shadow:0 12px 34px rgba(23,63,122,.07);
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6c7b;
+      --primary: #173f73;
+      --primary-soft: #e8eef7;
+      --border: #e2e6ea;
+      --font-size: 21px;
+      --font-family: 'Amiri', serif;
     }
-    body.theme-warm {--bg:#f3eee4;--surface:#fffaf1;--text:#302b24;--muted:#817665;--primary:#173f7a;--primary-soft:#eee5d2;--gold:#a77b2d;--gold-soft:#f5ead2;--border:#e5d9c4;}
-    body.theme-dark {--bg:#101a2b;--surface:#17243a;--text:#edf2fa;--muted:#aab7ca;--primary:#e0c27d;--primary-soft:#293750;--gold:#e0c27d;--gold-soft:#293750;--border:#34435b;--shadow:0 12px 34px rgba(0,0,0,.18);}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{background:var(--bg);color:var(--text);font-family:var(--font-family);line-height:1.9;padding-bottom:38px;transition:background .25s,color .25s}
-    button{font-family:inherit}
-    .app-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:10px max(16px,calc((100% - 900px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}
-    .brand{display:flex;align-items:center;gap:10px;min-width:0}
-    .brand-mark{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--primary);border:2px solid var(--gold);font-size:20px;line-height:1}
-    .app-title{font-size:17px;font-weight:700;color:var(--primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .header-actions{display:flex;gap:7px;flex-shrink:0}
-    .btn{border:1px solid var(--border);background:var(--surface);color:var(--text);padding:9px 13px;border-radius:12px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s;box-shadow:0 2px 7px rgba(20,40,70,.035)}
-    .btn:active{transform:scale(.97)} .btn:disabled{opacity:.35;cursor:not-allowed}
-    .btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}
-    .container{max-width:900px;margin:0 auto;padding:22px 16px 40px}
-    .card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:24px;margin-bottom:18px;box-shadow:var(--shadow)}
-    .cover-box{position:relative;overflow:hidden;text-align:center;padding:34px 24px 30px;border:1px solid rgba(181,138,58,.45);background:linear-gradient(145deg,var(--surface),var(--gold-soft));}
-    .cover-box:before,.cover-box:after{content:"✦";position:absolute;color:var(--gold);font-size:28px;opacity:.55}.cover-box:before{top:15px;right:18px}.cover-box:after{bottom:12px;left:18px}
-    .cover-ornament{width:76px;height:4px;border-radius:9px;background:var(--gold);margin:0 auto 20px}
-    .cover-badge{display:inline-block;background:var(--gold-soft);color:var(--primary);border:1px solid rgba(181,138,58,.3);padding:5px 17px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:13px}
-    .cover-title{font-size:clamp(29px,6vw,43px);line-height:1.5;font-weight:700;color:var(--primary);margin-bottom:8px}
-    .cover-sub{color:var(--muted);font-size:19px;line-height:1.8;max-width:540px;margin:0 auto 12px}
-    .cover-author{font-size:19px;font-weight:700;color:var(--primary);margin:12px 0 20px}
-    .settings-card{padding:17px 20px}
-    .settings-title{font-size:15px;color:var(--primary);font-weight:700;margin-bottom:12px}
-    .controls-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:13px}
-    .control-group{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-    .control-label{font-size:14px;color:var(--muted);font-weight:700}
-    .toc-panel{border-top:1px solid var(--border);margin-top:16px;padding-top:15px}
-    .toc-list{display:grid;gap:8px;margin-top:10px}
-    .toc-item{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:right;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:15px;font-weight:700;cursor:pointer}
-    .toc-item.active{border-color:var(--gold);background:var(--primary-soft);color:var(--primary)}
-    .toc-number{color:var(--gold);font-weight:700}
-    .chapter-card{padding:clamp(20px,4vw,38px);border-top:4px solid var(--gold)}
-    .chapter-topline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;color:var(--muted);font-size:13px;font-weight:700}
-    .chapter-kicker{color:var(--gold);letter-spacing:.2px}
-    .progress-track{height:4px;border-radius:9px;background:var(--bg);overflow:hidden;margin-bottom:22px}
-    .progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--primary),var(--gold));border-radius:9px;transition:width .3s}
-    .chapter-heading{font-size:clamp(23px,5vw,31px);font-weight:700;line-height:1.6;color:var(--primary);margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid var(--border);position:relative}
-    .chapter-heading:after{content:"";position:absolute;bottom:-2px;right:0;width:82px;height:3px;background:var(--gold);border-radius:4px}
-    .chapter-body{font-size:var(--font-size);text-align:justify;overflow-wrap:anywhere}
-    .chapter-body p{margin-bottom:21px;line-height:2.15}
-    .chapter-body p:last-child{margin-bottom:0}
-    .quran-verse{color:#9b7127;font-weight:700;background:var(--gold-soft);border:1px solid rgba(181,138,58,.18);border-radius:8px;padding:1px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-    body.theme-dark .quran-verse{color:#f0d48f}
-    .subheading-label{color:var(--primary);font-weight:700}
-    .reading-hint{text-align:center;color:var(--muted);font-size:13px;margin-top:25px;padding:9px;border-top:1px dashed var(--border)}
-    .nav-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:17px;border-top:1px solid var(--border)}
-    #chapterCounter{font-size:13px;color:var(--muted);font-weight:700;text-align:center}
-    .save-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,18px);background:var(--primary);color:#fff;padding:10px 22px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:.25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.2)}
-    .save-toast.show{opacity:1;transform:translate(-50%,0)}
-    .banner-ad{display:none}
-    body.reading-mode{padding:0;background:var(--surface)}
-    body.reading-mode .app-header,body.reading-mode .cover-box,body.reading-mode .settings-card,body.reading-mode .nav-footer,body.reading-mode .reading-hint{display:none!important}
-    body.reading-mode .container{max-width:850px;padding:12px 20px 35px}
-    body.reading-mode .chapter-card{border:0;border-radius:0;box-shadow:none;margin:0;padding:12px 3px;min-height:100vh;background:var(--surface)}
-    body.reading-mode .chapter-heading{margin-top:8px}
-    body.reading-mode .chapter-topline{margin-top:8px}
-    @media(max-width:600px){.app-header{padding:9px 12px}.app-title{font-size:15px}.brand-mark{width:34px;height:34px;flex-basis:34px}.btn{padding:8px 10px;font-size:14px}.container{padding:14px 11px 30px}.card{border-radius:18px;padding:18px;margin-bottom:13px}.cover-box{padding:27px 16px}.cover-sub{font-size:17px}.cover-author{font-size:17px}.settings-card{padding:15px}.controls-bar{justify-content:center}.control-group{justify-content:center}.chapter-card{padding:20px 17px}.chapter-body{text-align:right}.chapter-body p{line-height:2.05;margin-bottom:19px}.nav-footer .btn{max-width:42%}}
+
+    body.theme-warm {
+      --bg: #f3ead8;
+      --surface: #fbf6ec;
+      --text: #2c241b;
+      --muted: #6e5e4d;
+      --primary: #8a6825;
+      --primary-soft: #f5ecd8;
+      --border: #e3d5bc;
+    }
+
+    body.theme-dark {
+      --bg: #121619;
+      --surface: #1b2126;
+      --text: #e6ecf0;
+      --muted: #9aa7b2;
+      --primary: #8db5e8;
+      --primary-soft: #24384f;
+      --border: #2b343b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Amiri', serif;
+      line-height: 1.95;
+      padding-bottom: 84px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .app-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-family: 'Amiri', serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .cover-box {
+      text-align: center;
+      padding: 24px 18px;
+    }
+
+    .cover-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .cover-title {
+      font-size: 25px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .cover-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .cover-author {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .toc-list {
+      display: grid;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .toc-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      text-align: right;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Amiri', serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .toc-item.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .chapter-heading {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+      .chapter-body {
+      font-size: var(--font-size);
+      text-align: justify;
+    }
+
+    .chapter-body p {
+      margin-bottom: 15px;
+    }
+    .chapter-body p {
+      margin-bottom: 17px;
+      line-height: 2.05;
+    }
+    /* تمييز العناوين الفرعية والدروس والخلاصات */
+    .chapter-subheading {
+      display: block;
+      color: #173f73;
+      font-weight: 700;
+      font-size: 1.08em;
+      margin: 20px 0 8px;
+      padding: 5px 12px;
+      border-right: 4px solid #c49a3a;
+      background: linear-gradient(to left, rgba(196,154,58,.12), transparent 78%);
+      border-radius: 5px;
+    }
+    .chapter-body p.lesson-paragraph {
+      background: rgba(196,154,58,.08);
+      border-right: 3px solid #c49a3a;
+      border-radius: 7px;
+      padding: 10px 13px;
+    }
+    .quran-verse {
+      color: #426b2d;
+      font-weight: 700;
+      background: rgba(92,132,54,.09);
+      border-radius: 5px;
+      padding: 1px 3px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    body.theme-dark .chapter-subheading { color: #9fc4f2; background: rgba(141,181,232,.10); }
+    body.theme-dark .quran-verse { color: #b4d68b; background: rgba(116,155,76,.15); }
+    body.theme-warm .chapter-subheading { color: #76551b; }
+
+    .nav-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .banner-ad {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 58px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      z-index: 30;
+      font-size: 12px;
+      color: var(--muted);display: none;
+    }
+    
+
+    .ad-tag {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-weight: 700;
+      margin-left: 8px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: none;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 20px;
+      max-width: 440px;
+      width: 100%;
+      border: 1px solid var(--border);
+    }
+
+    .modal-box h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .modal-box p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .reader-dock{position:fixed;z-index:60;bottom:0;left:0;right:0;background:#102b52;border-top:2px solid #c9a44c;padding:3px 7px calc(3px + env(safe-area-inset-bottom));box-shadow:0 -5px 18px rgba(0,0,0,.18);transition:transform .22s ease}
+    .reader-dock.hidden{transform:translateY(110%)}
+    .dock-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:620px;margin:auto}
+    .dock-btn{height:42px!important;min-height:42px!important;max-height:42px!important;box-sizing:border-box;border:1px solid rgba(218,184,104,.48);border-radius:9px;background:#173b6b;color:#fff;font-family:inherit;font-size:11px!important;line-height:1.08; font-weight:700;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:4px;padding:3px 3px!important;cursor:pointer;white-space:normal}
+    .dock-btn .ico{font-size:14px;color:#e5c36f;line-height:1;flex:0 0 auto}
+    .dock-btn:active{background:#245184}
+    .dock-extra{display:none;max-width:620px;margin:0 auto 7px;padding:9px;border:1px solid rgba(218,184,104,.5);border-radius:10px;background:#173b6b;color:#fff;gap:7px;flex-wrap:wrap;justify-content:center}
+    .dock-extra.open{display:flex}
+    .dock-extra .btn{font-size:12px;padding:7px 10px}.more-label{width:100%;text-align:center;color:#f1d58e;font-weight:700;font-size:13px}.save-toast{position:fixed;z-index:80;left:50%;bottom:170px;transform:translate(-50%,12px);background:#173f73;color:#fff;border:1px solid #c9a44c;border-radius:10px;padding:9px 18px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}.save-toast.show{opacity:1;transform:translate(-50%,0)}
+    .audio-panel{display:none;max-width:620px;margin:0 auto 7px;padding:8px 10px;border-radius:10px;background:#173b6b;color:#fff;border:1px solid rgba(218,184,104,.5)}
+    .audio-panel.open{display:block}
+    .audio-panel audio{width:100%;height:34px}
+    .audio-title{font-size:12px;color:#f1d58e;margin-bottom:4px;font-weight:700}
+    @media(max-width:380px){.dock-btn{font-size:11px!important;gap:3px}.dock-btn .ico{font-size:15px}}
+    body{padding-bottom:155px}
+
   </style>
 </head>
 <body>
-  <header class="app-header">
-    <div class="brand">
-      <div class="brand-mark" aria-hidden="true">۞</div>
-      <div class="app-title">مكتبة القصص القرآني · قصة آدم عليه السلام</div>
-    </div>
-    <div class="header-actions">
-      <button class="btn" id="toggleTocBtn">الفهرس</button>
-      <button class="btn btn-primary" id="bookmarkBtn">حفظ العلامة</button>
-    </div>
-  </header>
-
-  <main class="container">
+<main class="container">
     <section class="card cover-box">
-      <div class="cover-ornament"></div>
       <div class="cover-badge">الطبعة الأولى</div>
       <h1 class="cover-title">قصة آدم عليه السلام</h1>
       <p class="cover-sub">بداية الإنسان... ودروس الخلق والتوبة والاستخلاف</p>
@@ -105,47 +346,55 @@
       <button class="btn btn-primary" id="continueBtn">متابعة القراءة من حيث توقفت</button>
     </section>
 
-    <section class="card settings-card">
-      <div class="settings-title">إعدادات القراءة</div>
-      <div class="controls-bar">
-        <div class="control-group">
-          <span class="control-label">حجم الخط:</span>
-          <button class="btn" id="fontSmaller">أ-</button>
-          <button class="btn" id="fontLarger">أ+</button>
-          <button class="btn" id="toggleFontFamily">تغيير نوع الخط</button>
-        </div>
-        <div class="control-group">
-          <button class="btn" id="themeLight">نهاري</button>
-          <button class="btn" id="themeWarm">ورقي</button>
-          <button class="btn" id="themeDark">ليلي</button>
-        </div>
-      </div>
-
-      <div id="tocPanel" class="toc-panel" style="display: none;">
-        <strong class="settings-title">فصول الكتاب</strong>
+    <section class="card" id="tocCard">
+      <div id="tocPanel" style="display: none;">
+        <strong style="font-size: 15px;">فصول الكتاب:</strong>
         <div class="toc-list" id="tocList"></div>
       </div>
     </section>
 
-    <article class="card chapter-card" id="chapterCard">
-      <div class="chapter-topline">
-        <span class="chapter-kicker">من صفحات الكتاب</span>
-        <span id="chapterCounter">القسم 1</span>
-      </div>
-      <div class="progress-track" aria-label="تقدم القراءة"><div class="progress-fill" id="readingProgress"></div></div>
+    <article class="card">
       <h2 class="chapter-heading" id="chapterTitle"></h2>
-      <div class="chapter-body" id="chapterBody" aria-label="نص القراءة"></div>
-      <p class="reading-hint">المس نص القراءة مرة لإخفاء عناصر التحكم، والمس مرة أخرى لإظهارها</p>
+      <div class="chapter-body" id="chapterBody"></div>
 
       <div class="nav-footer">
         <button class="btn" id="prevBtn">الفصل السابق</button>
-        
+        <span id="chapterCounter" style="font-size: 13px; color: var(--muted); align-self: center;"></span>
         <button class="btn btn-primary" id="nextBtn">الفصل التالي</button>
       </div>
     </article>
   </main>
-  <div class="save-toast" id="saveToast" role="status" aria-live="polite">تم الحفظ</div>
 
+  
+
+  <div class="reader-dock" id="readerDock" aria-label="أدوات القراءة">
+    <div class="audio-panel" id="audioPanel">
+      <div class="audio-title">الاستماع إلى قصة آدم عليه السلام</div>
+      <audio id="bookAudio" controls preload="metadata">
+        <source src="./book-audio.mp3" type="audio/mpeg">
+        متصفحك لا يدعم تشغيل الصوت.
+      </audio>
+    </div>
+    <div class="dock-extra" id="morePanel" aria-label="إعدادات القراءة">
+      <div class="more-label">المظهر</div>
+      <button class="btn" id="themeLight">نهاري</button>
+      <button class="btn" id="themeWarm">ورقي</button>
+      <button class="btn" id="themeDark">ليلي</button>
+      <div class="more-label">حجم الخط</div>
+      <button class="btn" id="fontSmallerDock">تصغير الخط أ−</button>
+      <button class="btn" id="fontLargerDock">تكبير الخط أ+</button>
+      <button class="btn" id="scrollTopDock">العودة للأعلى</button>
+    </div>
+    <div class="dock-grid">
+      <button class="dock-btn" id="dockSave"><span class="ico">🔖</span><span>حفظ علامة</span></button>
+      <button class="dock-btn" id="dockRestore"><span class="ico">↩</span><span>الانتقال للعلامة</span></button>
+      <button class="dock-btn" id="dockToc"><span class="ico">☷</span><span>الفهرس</span></button>
+      <button class="dock-btn" id="dockMore"><span class="ico">⋯</span><span>المزيد</span></button>
+      <button class="dock-btn" id="dockShare"><span class="ico">↗</span><span>مشاركة</span></button>
+      <button class="dock-btn" id="dockAudio"><span class="ico">♫</span><span>الاستماع</span></button>
+    </div>
+  </div>
+  <div id="saveToast" class="save-toast" role="status" aria-live="polite">تم الحفظ</div>
   <script>
     const chapters = [
       {
@@ -314,132 +563,174 @@
     ];
 
     let currentIndex = Number(localStorage.getItem('adam_story_chapter') || 0);
-    if (!Number.isInteger(currentIndex) || currentIndex < 0 || currentIndex >= chapters.length) currentIndex = 0;
     let fontSize = Number(localStorage.getItem('adam_story_fontsize') || 19);
-    let useAmiri = localStorage.getItem('adam_story_font_v2') !== 'cairo';
-
     const chapterTitleEl = document.getElementById('chapterTitle');
     const chapterBodyEl = document.getElementById('chapterBody');
     const chapterCounterEl = document.getElementById('chapterCounter');
     const tocPanelEl = document.getElementById('tocPanel');
     const tocListEl = document.getElementById('tocList');
-    const readingProgressEl = document.getElementById('readingProgress');
+    const readerDock = document.getElementById('readerDock');
+    const audioPanel = document.getElementById('audioPanel');
+    const morePanel = document.getElementById('morePanel');
+    const bookAudio = document.getElementById('bookAudio');
+    const saveToast = document.getElementById('saveToast');
+    let toastTimer;
 
+    function showSavedMessage(message='تم الحفظ') {
+      saveToast.textContent = message;
+      saveToast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => saveToast.classList.remove('show'), 1900);
+    }
     function applyPreferences() {
       document.documentElement.style.setProperty('--font-size', fontSize + 'px');
-      document.documentElement.style.setProperty(
-        '--font-family',
-        useAmiri ? "'Amiri', serif" : "'Cairo', sans-serif"
-      );
+      document.documentElement.style.setProperty('--font-family', "'Amiri', serif");
       localStorage.setItem('adam_story_fontsize', String(fontSize));
-      localStorage.setItem('adam_story_font_v2', useAmiri ? 'amiri' : 'cairo');
     }
-
+    function setTheme(theme) {
+      document.body.classList.remove('theme-warm','theme-dark');
+      if (theme === 'warm') document.body.classList.add('theme-warm');
+      if (theme === 'dark') document.body.classList.add('theme-dark');
+      localStorage.setItem('adam_story_theme', theme);
+    }
     function renderToc() {
       tocListEl.innerHTML = '';
       chapters.forEach((ch, idx) => {
         const btn = document.createElement('button');
         btn.className = 'toc-item' + (idx === currentIndex ? ' active' : '');
-        btn.innerHTML = `<span>${ch.title}</span><span>${idx + 1}</span>`;
-        btn.onclick = () => {
-          goToChapter(idx, true);
-          tocPanelEl.style.display = 'none';
-        };
+        btn.textContent = `${ch.title} — ${idx + 1}`;
+        btn.onclick = () => { goToChapter(idx); tocPanelEl.style.display = 'none'; };
         tocListEl.appendChild(btn);
       });
     }
-
-    function formatParagraph(paragraph) {
-      let content = paragraph.replace(/﴿([^﴾]+)﴾/g, '<span class="quran-verse">﴿$1﴾</span>');
-      const heading = content.match(/^((?:\d+\.\s*[^:]{2,75}:|دروس الفصل:|خلاصة الفصل:|مقدمة الفصل:|منهج الكتاب:|الإهداء:|كلمة المؤلف:))/);
-      if (heading) {
-        content = '<strong class="subheading-label">' + heading[1] + '</strong>' + content.slice(heading[1].length);
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    }
+    function renderFormattedParagraph(value) {
+      let safe = escapeHTML(value);
+      // الآيات محصورة بعلامتي المصحف ﴿ ﴾ في نص الكتاب.
+      safe = safe.replace(/﴿([\s\S]*?)﴾/g, '<span class="quran-verse">﴿$1﴾</span>');
+      const lead = safe.match(/^(\s*(?:\d+\.\s*)?)([^:：]{2,55}[:：])/);
+      let cls = '';
+      if (/^(?:دروس الفصل|خلاصة الفصل|مقدمة الفصل|مدخل إلى المقدمة|الإهداء|كلمة المؤلف)/.test(value.trim())) cls = ' class="lesson-paragraph"';
+      if (lead) {
+        const heading = lead[1] + '<span class="chapter-subheading">' + lead[2] + '</span>';
+        safe = heading + safe.slice(lead[0].length);
       }
-      return '<p>' + content + '</p>';
+      return `<p${cls}>${safe}</p>`;
     }
 
-    function showSaveToast() {
-      const toast = document.getElementById('saveToast');
-      if (!toast) return;
-      toast.classList.add('show');
-      window.setTimeout(() => toast.classList.remove('show'), 1800);
-    }
-
-    function goToChapter(index) {
+    function goToChapter(index, scrollTop=true) {
       if (index < 0 || index >= chapters.length) return;
       currentIndex = index;
       localStorage.setItem('adam_story_chapter', String(currentIndex));
-
       const ch = chapters[currentIndex];
       chapterTitleEl.textContent = ch.title;
-      chapterBodyEl.innerHTML = ch.paragraphs.map(formatParagraph).join('');
+      chapterBodyEl.innerHTML = ch.paragraphs.map(renderFormattedParagraph).join('');
       chapterCounterEl.textContent = `القسم ${currentIndex + 1} من ${chapters.length}`;
-      readingProgressEl.style.width = `${((currentIndex + 1) / chapters.length) * 100}%`;
-
       document.getElementById('prevBtn').disabled = currentIndex === 0;
       document.getElementById('nextBtn').disabled = currentIndex === chapters.length - 1;
-
       renderToc();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (scrollTop) window.scrollTo({top:0,behavior:'smooth'});
     }
-
-    document.getElementById('toggleTocBtn').onclick = () => {
-      const isHidden = tocPanelEl.style.display === 'none';
-      tocPanelEl.style.display = isHidden ? 'block' : 'none';
-    };
-
-    document.getElementById('bookmarkBtn').onclick = () => {
-      localStorage.setItem('adam_story_chapter', String(currentIndex));
-      showSaveToast();
-    };
-
+    function getReadingPosition() {
+      return { chapter: currentIndex, scrollY: Math.max(0, window.scrollY || window.pageYOffset || 0), audioTime: Number(bookAudio.currentTime || 0) };
+    }
+    function restorePosition(position, message) {
+      if (!position || !Number.isInteger(Number(position.chapter)) || Number(position.chapter) < 0 || Number(position.chapter) >= chapters.length) {
+        showSavedMessage('لا توجد علامة محفوظة بعد'); return;
+      }
+      goToChapter(Number(position.chapter), false);
+      requestAnimationFrame(() => window.scrollTo({top:Math.max(0, Number(position.scrollY)||0),behavior:'smooth'}));
+      const t = Number(position.audioTime);
+      if (Number.isFinite(t) && t > 0) {
+        const setTime = () => { try { bookAudio.currentTime = t; } catch(e) {} };
+        if (bookAudio.readyState >= 1) setTime(); else bookAudio.addEventListener('loadedmetadata', setTime, {once:true});
+      }
+      if (message) showSavedMessage(message);
+    }
     document.getElementById('continueBtn').onclick = () => {
-      const saved = Number(localStorage.getItem('adam_story_chapter') || 0);
-      goToChapter(saved);
+      let last = null;
+      try { last = JSON.parse(localStorage.getItem('adam_story_last_position') || 'null'); } catch(e) {}
+      if (last) restorePosition(last, 'تمت متابعة القراءة');
+      else goToChapter(Number(localStorage.getItem('adam_story_chapter') || 0));
     };
-
     document.getElementById('prevBtn').onclick = () => goToChapter(currentIndex - 1);
     document.getElementById('nextBtn').onclick = () => goToChapter(currentIndex + 1);
-
-    document.getElementById('fontLarger').onclick = () => {
-      if (fontSize < 28) {
-        fontSize += 2;
-        applyPreferences();
+    function changeFont(delta) { fontSize = Math.max(15, Math.min(30, fontSize + delta)); applyPreferences(); }
+    document.getElementById('fontSmallerDock').onclick = () => changeFont(-2);
+    document.getElementById('fontLargerDock').onclick = () => changeFont(2);
+    document.getElementById('themeLight').onclick = () => setTheme('light');
+    document.getElementById('themeWarm').onclick = () => setTheme('warm');
+    document.getElementById('themeDark').onclick = () => setTheme('dark');
+    document.getElementById('dockSave').onclick = () => {
+      try { localStorage.setItem('adam_story_bookmark', JSON.stringify(getReadingPosition())); showSavedMessage('تم الحفظ'); }
+      catch(e) { showSavedMessage('تعذر الحفظ على هذا المتصفح'); }
+    };
+    document.getElementById('dockRestore').onclick = () => {
+      let mark = null; try { mark = JSON.parse(localStorage.getItem('adam_story_bookmark') || 'null'); } catch(e) {}
+      restorePosition(mark, 'تم الانتقال إلى العلامة');
+    };
+    document.getElementById('dockToc').onclick = () => {
+      tocPanelEl.style.display = tocPanelEl.style.display === 'none' ? 'block' : 'none';
+      if (tocPanelEl.style.display === 'block') document.getElementById('tocCard').scrollIntoView({behavior:'smooth',block:'nearest'});
+    };
+    document.getElementById('dockMore').onclick = () => {
+      morePanel.classList.toggle('open');
+      audioPanel.classList.remove('open');
+    };
+    document.getElementById('scrollTopDock').onclick = () => window.scrollTo({top:0,behavior:'smooth'});
+    document.getElementById('dockShare').onclick = async () => {
+      const shareData = {title:'قصة آدم عليه السلام', text:'كتاب قصة آدم عليه السلام – تأليف حسين محمد الدبي', url:location.href};
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch(e) { if (e && e.name !== 'AbortError') showSavedMessage('تعذرت المشاركة'); }
+      } else {
+        const copyText = `${shareData.text}\n${shareData.url}`;
+        try {
+          if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(copyText);
+          else { const area=document.createElement('textarea'); area.value=copyText; area.style.position='fixed'; area.style.opacity='0'; document.body.appendChild(area); area.select(); const ok=document.execCommand('copy'); area.remove(); if(!ok) throw new Error('copy failed'); }
+          showSavedMessage('تم نسخ نص المشاركة والرابط');
+        } catch(e) { showSavedMessage('تعذر النسخ؛ استخدم مشاركة المتصفح'); }
       }
     };
-
-    document.getElementById('fontSmaller').onclick = () => {
-      if (fontSize > 15) {
-        fontSize -= 2;
-        applyPreferences();
+    document.getElementById('dockAudio').onclick = async () => {
+      audioPanel.classList.add('open'); morePanel.classList.remove('open');
+      audioPanel.scrollIntoView({behavior:'smooth',block:'nearest'});
+      if (bookAudio.paused) {
+        try {
+          await bookAudio.play();
+          showSavedMessage('بدأ تشغيل التسجيل الصوتي');
+        } catch (err) {
+          showSavedMessage('تعذر تشغيل الصوت؛ تأكد من وجود book-audio.mp3 بجانب ملف الكتاب');
+        }
+      } else {
+        bookAudio.pause();
+        showSavedMessage('تم إيقاف الاستماع مؤقتاً');
       }
     };
+    bookAudio.addEventListener('error', () => showSavedMessage('ملف الصوت غير موجود أو تعذر قراءته'));
 
-    document.getElementById('toggleFontFamily').onclick = () => {
-      useAmiri = !useAmiri;
-      applyPreferences();
-    };
-
-    document.getElementById('themeLight').onclick = () => {
-      document.body.classList.remove('theme-warm', 'theme-dark');
-    };
-
-    document.getElementById('themeWarm').onclick = () => {
-      document.body.classList.remove('theme-dark');
-      document.body.classList.add('theme-warm');
-    };
-
-    document.getElementById('themeDark').onclick = () => {
-      document.body.classList.remove('theme-warm');
-      document.body.classList.add('theme-dark');
-    };
-
-    // لمسة داخل نص القصة تبدّل بين وضع القراءة الكامل والواجهة العادية.
-    chapterBodyEl.addEventListener('click', () => {
-      document.body.classList.toggle('reading-mode');
+    // حفظ موضع القراءة تلقائياً ليختلف عن العلامة اليدوية.
+    let progressTimer;
+    function saveProgress() {
+      try { localStorage.setItem('adam_story_last_position', JSON.stringify(getReadingPosition())); } catch(e) {}
+    }
+    window.addEventListener('scroll', () => { clearTimeout(progressTimer); progressTimer=setTimeout(saveProgress,250); }, {passive:true});
+    bookAudio.addEventListener('timeupdate', saveProgress);
+    window.addEventListener('pagehide', saveProgress);
+    // إخفاء الشريط بلمسة على مساحة المحتوى فقط، وإعادته بلمسة ثانية.
+    document.querySelector('main.container').addEventListener('click', (event) => {
+      if (event.target.closest('button,a,input,select,textarea,audio,video')) return;
+      readerDock.classList.toggle('hidden');
+    });
+    readerDock.addEventListener('click', (event) => event.stopPropagation());
+    // إظهار الشريط عند لمس الصفحة وهو مخفي.
+    document.addEventListener('click', (event) => {
+      if (readerDock.classList.contains('hidden') && !readerDock.contains(event.target) && !event.target.closest('button,a,input,select,textarea,audio,video')) readerDock.classList.remove('hidden');
     });
 
     applyPreferences();
+    setTheme(localStorage.getItem('adam_story_theme') || 'light');
     goToChapter(currentIndex, false);
   </script>
 </body>
